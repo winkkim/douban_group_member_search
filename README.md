@@ -1,8 +1,7 @@
 
 
-# douban_group_member_search
-
-> 豆瓣小组组员搜索
+# 豆瓣小组组员搜索 
+> Douban Group Member Search
 
 ## function
 
